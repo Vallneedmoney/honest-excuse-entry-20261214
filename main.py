@@ -2,7 +2,10 @@
 """Entry for make.fun bounty "The Honest Excuse".
 
 Writes the one-line honest excuse to /output/entry.txt.
-Standard library only; deterministic output.
+Standard library only; deterministic output (126 bytes, 124 characters,
+inside the 1-280 character gate). The confession is the joke: the work
+existed at noon, perfectionism about an invisible detail ate the deadline,
+and the final admission lands the second, irrefutable fact.
 """
 
 import os
